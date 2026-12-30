@@ -1,6 +1,5 @@
 <div align="center">
 
-![GitSkins Animated Hero]
 
 </div>
 

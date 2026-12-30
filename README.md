@@ -1,6 +1,6 @@
 <div align="center">
 
-![GitSkins Animated Hero](https://www.gitskins.com/api/section/hero?username=sufiyanahmed120&theme=aurora&style=aura)
+![GitSkins Animated Hero]
 
 </div>
 
